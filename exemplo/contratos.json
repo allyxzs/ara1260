@@ -1,0 +1,77 @@
+{
+  "reference": "2026-12-17",
+  "contracts": [
+    {
+      "id": "C-101",
+      "client": "Padaria Central",
+      "value": 48000,
+      "start": "2026-01-15",
+      "end": "2027-01-14",
+      "status": "active",
+      "owner": "Marina"
+    },
+    {
+      "id": "C-102",
+      "client": "Clínica Vitta",
+      "value": 126000,
+      "start": "2026-03-01",
+      "end": "2027-02-28",
+      "status": "active",
+      "owner": "Rafael"
+    },
+    {
+      "id": "C-103",
+      "client": "TransLog Sul",
+      "value": 89000,
+      "start": "2025-12-20",
+      "end": "2026-12-19",
+      "status": "active",
+      "owner": "Marina"
+    },
+    {
+      "id": "C-104",
+      "client": "Hotel Serra",
+      "value": 64000,
+      "start": "2026-06-01",
+      "end": "2027-05-31",
+      "status": "pending",
+      "owner": "Lia"
+    },
+    {
+      "id": "C-105",
+      "client": "Escola Horizonte",
+      "value": 37500,
+      "start": "2025-09-01",
+      "end": "2026-08-31",
+      "status": "expired",
+      "owner": "Rafael"
+    },
+    {
+      "id": "C-106",
+      "client": "Farma Boa Praça",
+      "value": 97200,
+      "start": "2026-02-10",
+      "end": "2027-01-09",
+      "status": "active",
+      "owner": "Lia"
+    },
+    {
+      "id": "C-107",
+      "client": "Construtora Alicerce",
+      "value": 210000,
+      "start": "2026-04-01",
+      "end": "2028-03-31",
+      "status": "active",
+      "owner": "Marina"
+    },
+    {
+      "id": "C-108",
+      "client": "Café Aroma",
+      "value": 22800,
+      "start": "2026-11-01",
+      "end": "2027-10-31",
+      "status": "draft",
+      "owner": "Rafael"
+    }
+  ]
+}
